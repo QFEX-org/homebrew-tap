@@ -5,21 +5,21 @@
 class Qfex < Formula
   desc "CLI for the QFEX perpetual futures exchange"
   homepage "https://github.com/QFEX-org/cli"
-  version "0.3.13"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/QFEX-org/cli/releases/download/v0.3.13/qfex_0.3.13_darwin_amd64.tar.gz"
-      sha256 "b173c9f2410fe9dc8e5e0400446cdd6a91f5e0b4d40c4f16a6f5ca93e33049f3"
+      url "https://github.com/QFEX-org/cli/releases/download/v0.4.0/qfex_0.4.0_darwin_amd64.tar.gz"
+      sha256 "a82df967d792a6012e88bf70572c17cfab221335b75b21a313a6dbe958729d5a"
 
       define_method(:install) do
         bin.install "qfex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/QFEX-org/cli/releases/download/v0.3.13/qfex_0.3.13_darwin_arm64.tar.gz"
-      sha256 "05aaf1f7b1e5ff8461a3f82bda275dd237372c372123bc4634ba01d667aba176"
+      url "https://github.com/QFEX-org/cli/releases/download/v0.4.0/qfex_0.4.0_darwin_arm64.tar.gz"
+      sha256 "134de94574e74676e49f3875bb480fd45c73b156ccfd2a4ec2ec328774cbff49"
 
       define_method(:install) do
         bin.install "qfex"
@@ -29,15 +29,15 @@ class Qfex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/QFEX-org/cli/releases/download/v0.3.13/qfex_0.3.13_linux_amd64.tar.gz"
-      sha256 "5cce394e2d995e67daf5108da9680fa0682e287682fa66d4de1b89682c83354d"
+      url "https://github.com/QFEX-org/cli/releases/download/v0.4.0/qfex_0.4.0_linux_amd64.tar.gz"
+      sha256 "cbffa5cdacbcbda3af07c0c4a055d490525f4ea80e95d437deaed2f0853294d7"
       define_method(:install) do
         bin.install "qfex"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/QFEX-org/cli/releases/download/v0.3.13/qfex_0.3.13_linux_arm64.tar.gz"
-      sha256 "559c06acd462ee6e5c32ea4d96df719dfd1df59d015c9a03921d5824fc304d84"
+      url "https://github.com/QFEX-org/cli/releases/download/v0.4.0/qfex_0.4.0_linux_arm64.tar.gz"
+      sha256 "8bee83a08021e89f647e0fb7445558b30d544387545bab9cf88e134afa1d084d"
       define_method(:install) do
         bin.install "qfex"
       end
